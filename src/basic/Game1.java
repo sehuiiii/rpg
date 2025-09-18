@@ -1,20 +1,22 @@
+package basic;
+
 import java.util.Scanner;
 
-public class Game {
-    private Player player;
+public class Game1 {
+    private Player1 player;
     private Scanner sc = new Scanner(System.in);
 
     public void start() {
         System.out.print("플레이어 이름 입력: ");
         String name = sc.nextLine();
-        player = new Player(name);
+        player = new Player1(name);
         System.out.println(name + "의 모험이 시작된다!");
 
-        Monster monster = new Monster("슬라임", 30, 5);
+        Monster1 monster = new Monster1("슬라임", 30, 5);
         battle(monster);
     }
 
-    private void battle(Monster monster) {
+    private void battle(Monster1 monster) {
         System.out.println(monster.getName() + "이(가) 나타났다!");
 
         while (player.isAlive() && monster.isAlive()) {
@@ -34,7 +36,7 @@ public class Game {
 
         if (player.isAlive()) {
             System.out.println("승리했다!");
-            player.addItem(new Item("초급 검", 5, 0));
+            player.addItem(new Item1("초급 검", 5, 0));
         } else {
             System.out.println("패배했다...");
         }

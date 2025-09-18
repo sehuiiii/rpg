@@ -3,12 +3,7 @@ public class Item {
     private int attackBoost;
     private int defenseBoost;
 
-    public Item(String name, int attackBoost, int defenseBoost) {
-        this.name = name;
-        this.attackBoost = attackBoost;
-        this.defenseBoost = defenseBoost;
-    }
-
+    public Item(String name, int a, int d) { this.name = name; this.attackBoost = a; this.defenseBoost = d; }
     public String getName() { return name; }
     public int getAttackBoost() { return attackBoost; }
     public int getDefenseBoost() { return defenseBoost; }

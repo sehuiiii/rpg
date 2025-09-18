@@ -2,24 +2,17 @@ public class Monster {
     private String name;
     private int hp;
     private int attack;
+    private int expReward;
 
-    public Monster(String name, int hp, int attack) {
-        this.name = name;
-        this.hp = hp;
-        this.attack = attack;
+    public Monster(String name, int hp, int atk, int expReward) {
+        this.name = name; this.hp = hp; this.attack = atk; this.expReward = expReward;
     }
 
-    public void takeDamage(int damage) {
-        hp -= damage;
-        System.out.println(name + "은(는) " + damage + "의 피해를 입었다! (남은 HP: " + hp + ")");
-    }
-
-    public boolean isAlive() {
-        return hp > 0;
-    }
-
-    // getter
-    public int getAttack() { return attack; }
-    public int getHp() { return hp; }
     public String getName() { return name; }
+    public int getHp() { return hp; }
+    public int getAttack() { return attack; }
+    public int getExpReward() { return expReward; }
+
+    public void takeDamage(int d) { hp -= d; }
+    public boolean isAlive() { return hp > 0; }
 }
